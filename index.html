@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="head">
+        <div class="search-box">
+            <input id="search" type="search" placeholder="Enter your location" style="color: black;">
+            <button id="btn" type="button">Search</button>
+        </div>
+    </div>
+
+    <div id="body">
+        <div class="temp">XY°C</div>
+        <div class="loc">
+            <div class="State">City</div>
+            <div class="tdd">
+                <span>hr:min</span><span>Day</span><span>YYYY-MM-DD</span>
+            </div>
+        </div>
+        <div class="weather">
+            <div class="icon">
+                <img src="./weather-app.png" height="60px">
+            </div>
+            <div class="status">Status</div>
+        </div>
+    </div>
+
+    <script src="./api.js"></script>
+</body>
+</html>
